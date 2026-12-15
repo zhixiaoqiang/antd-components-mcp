@@ -115,7 +115,7 @@ dayjs.locale('zh-cn');
 | showWeek | DatePicker 下展示当前周 | boolean | false | 5.14.0 |
 | value | 日期 | [dayjs](https://day.js.org/) | - |  |
 | onChange | 时间发生变化的回调 | function(date: dayjs \| null, dateString: string \| null) | - |  |
-| onOk | 点击确定按钮的回调 | function() | - |  |
+| onOk | 点击确定按钮的回调 | function(date: dayjs \| dayjs[]) | - |  |
 | onPanelChange | 日期面板变化时的回调 | function(value, mode) | - |  |
 ### DatePicker\[picker=year]
 | 参数 | 说明 | 类型 | 默认值 | 版本 |

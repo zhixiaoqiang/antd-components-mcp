@@ -691,6 +691,7 @@ export default App;
 ```
 ### 自定义筛选的搜索
 `filterSearch` 用于开启筛选项的搜索，通过 `filterSearch:(input, record) => boolean` 设置自定义筛选方法
+本例中，搜索 Name 列的树形筛选项会高亮匹配节点；搜索 Address 列的菜单筛选项只会显示匹配项。
 
 ```tsx
 import React from 'react';
