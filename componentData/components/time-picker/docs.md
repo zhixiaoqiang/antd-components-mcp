@@ -3,9 +3,10 @@
 ## API
 ---
 ```jsx
+import { TimePicker } from 'antd';
 import dayjs from 'dayjs';
-import customParseFormat from 'dayjs/plugin/customParseFormat'
-dayjs.extend(customParseFormat)
+import customParseFormat from 'dayjs/plugin/customParseFormat';
+dayjs.extend(customParseFormat);
 <TimePicker defaultValue={dayjs('13:30:56', 'HH:mm:ss')} />;
 ```
 | 参数 | 说明 | 类型 | 默认值 | 版本 | [全局配置](/components/config-provider#component-config) |
@@ -47,6 +48,7 @@ dayjs.extend(customParseFormat)
 | onCalendarChange | 待选日期发生变化的回调。`info` 参数自 4.4.0 添加 | function(dates: \[dayjs, dayjs], dateStrings: \[string, string], info: { range:`start`\|`end` }) | - |  | × |
 | onChange | 时间发生变化的回调 | function(time: dayjs, timeString: string): void | - |  | × |
 | onClear | 点击清除按钮时的回调 | () => void | - | 6.5.0 | × |
+| onOk | 点击确定按钮时的回调 | function(time: dayjs) | - |  | × |
 | onOpenChange | 面板打开/关闭时的回调 | (open: boolean) => void | - |  | × |
 ### AllowClearConfig
 支持全局配置的字段按组件配置、全局配置、默认值的顺序取值。`allowClear={true}` 继承全局配置；`disabled: false` 和 `tabIndex: 0` 可覆盖全局值。
