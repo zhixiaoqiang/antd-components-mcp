@@ -38,11 +38,12 @@ interface Option {
 ```
 ### 方法 {#methods}
 #### Checkbox
-| 名称          | 描述                      | 版本   |
-| ------------- | ------------------------- | ------ |
-| blur()        | 移除焦点                  |        |
-| focus()       | 获取焦点                  |        |
-| nativeElement | 返回 Checkbox 的 DOM 节点 | 5.17.3 |
+| 名称          | 描述                            | 版本   |
+| ------------- | ------------------------------- | ------ |
+| blur()        | 移除焦点                        |        |
+| focus()       | 获取焦点                        |        |
+| input         | 返回 Checkbox 的原生 input 元素 |        |
+| nativeElement | 返回 Checkbox 的 DOM 节点       | 5.17.3 |
 ## FAQ
 ### 为什么在 Form.Item 下不能绑定数据？ {#faq-form-item-limitations}
 Form.Item 默认绑定值属性到 `value` 上，而 Checkbox 的值属性为 `checked`。你可以通过 `valuePropName` 来修改绑定的值属性。

@@ -45,7 +45,7 @@
 | label | 清除按钮的无障碍名称 | string | 组件的本地化文案 | 6.7.0 | 6.7.0 |
 | tabIndex | 清除按钮的 Tab 键顺序。`-1` 表示不参与 Tab 键导航 | number | 0 | 6.7.0 | 6.7.0 |
 ## Ref
-| 名称 | 说明 | 参数 | 版本 |
+| 名称 | 说明 | 类型 | 版本 |
 | --- | --- | --- | --- |
 | blur() | 移除焦点 | - |  |
 | focus() | 获取焦点 | (option?: { preventScroll?: boolean, cursor?: 'start' \| 'end' \| 'all' }) | cursor - 5.22.0 |

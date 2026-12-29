@@ -70,3 +70,4 @@ return (
 | ------- | -------- |
 | blur()  | 移除焦点 |
 | focus() | 获取焦点 |
+| nativeElement | 返回 Radio 的 DOM 节点 |

@@ -27,7 +27,7 @@
 | suffix | 设置数值的后缀 | ReactNode | - |  |
 | title | 数值的标题 | ReactNode | - |  |
 | value | 数值内容 | number | - |  |
-| valueStyle | 设置数值区域的样式 | CSSProperties | - |  |
+| ~~valueStyle~~ | 设置数值区域的样式，请使用 `styles.content` 替代 | CSSProperties | - |  |
 | onFinish | 倒计时完成时触发 | () => void | - |  |
 | onChange | 倒计时时间变化时触发 | (value: number) => void | - | - |
 #### Statistic.Timer <Badge>5.25.0+</Badge>
@@ -39,6 +39,6 @@
 | suffix | 设置数值的后缀 | ReactNode | - |  |
 | title | 数值的标题 | ReactNode | - |  |
 | value | `countdown` 模式下为目标时间，`countup` 模式下为起始时间（毫秒时间戳） | number | - |  |
-| valueStyle | 设置数值区域的样式 | CSSProperties | - |  |
+| ~~valueStyle~~ | 设置数值区域的样式，请使用 `styles.content` 替代 | CSSProperties | - |  |
 | onFinish | 倒计时完成时触发，指定为 `countup` 时此属性不生效 | () => void | - |  |
 | onChange | 倒计时时间变化时触发 | (value: number) => void | - |  |

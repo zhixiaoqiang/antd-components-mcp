@@ -15,6 +15,10 @@
 ```jsx
 <Affix style={{ position: 'absolute', top: y, left: x }}>...</Affix>
 ```
+### 方法 {#methods}
+| 名称             | 说明                      | 版本 |
+| ---------------- | ------------------------- | ---- |
+| updatePosition() | 手动重新计算 Affix 的位置 |      |
 ## FAQ
 ### Affix 使用 `target` 绑定容器时，元素会跑到容器外。 {#faq-target-container}
 从性能角度考虑，我们只监听容器滚动事件。如果希望任意滚动，你可以在窗体添加滚动监听：<https://codesandbox.io/s/stupefied-maxwell-ophqnm?file=/index.js>

@@ -52,6 +52,30 @@ const App: React.FC = () => (
 );
 export default App;
 ```
+### 填充样式下的自定义图标
+填充样式下，普通节点应为实心圆点，蓝色和红色时钟及加载图标应清晰可见。设置 `dotBg` 后，两种变体都应保留指定的背景色。
+
+```tsx
+import React from 'react';
+import { ClockCircleOutlined } from '@ant-design/icons';
+import { ConfigProvider, Flex, Timeline } from 'antd';
+import type { TimelineProps } from 'antd';
+const iconItems: TimelineProps['items'] = [
+  { color: 'blue', icon: <ClockCircleOutlined />, content: 'Blue clock' },
+  { color: 'red', icon: <ClockCircleOutlined />, content: 'Red clock' },
+  { loading: true, content: 'Loading' },
+];
+const App: React.FC = () => (
+  <Flex wrap gap="large">
+    <Timeline variant="filled" items={[{ content: 'Filled' }, ...iconItems]} />
+    <ConfigProvider theme={{ components: { Timeline: { dotBg: 'yellow' } } }}>
+      <Timeline variant="filled" items={[{ content: 'Filled with dotBg' }, ...iconItems]} />
+      <Timeline variant="outlined" items={[{ content: 'Outlined with dotBg' }, ...iconItems]} />
+    </ConfigProvider>
+  </Flex>
+);
+export default App;
+```
 ### 等待及排序
 节点支持 `loading` 属性表示加载，`reverse` 属性用于控制节点排序。
 
