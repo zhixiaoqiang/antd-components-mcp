@@ -396,14 +396,14 @@ const App: React.FC = () => {
 export default App;
 ```
 ### 自动大小
-自适应内容高度。
+设置 `rows={1}` 时仍可输入多行文本。要让输入框随内容增高，可设置 `autoSize`。试着输入五行文本，本例中的输入框会增高到四行，之后可在框内滚动。
 
 ```tsx
 import React from 'react';
 import { Mentions } from 'antd';
 const App: React.FC = () => (
   <Mentions
-    autoSize
+    autoSize={{ minRows: 1, maxRows: 4 }}
     style={{ width: '100%' }}
     options={[
       {

@@ -917,6 +917,39 @@ const App: React.FC = () => {
 };
 export default App;
 ```
+### 填充样式下的自定义图标
+在点状和内联步骤条中，用 `iconRender` 包裹的时钟图标应清晰可见。点击其他步骤时，圆点在波纹动画期间应保持可见。
+
+```tsx
+import React from 'react';
+import { ClockCircleOutlined } from '@ant-design/icons';
+import { Flex, Steps } from 'antd';
+import type { StepsProps } from 'antd';
+const App: React.FC = () => {
+  const [current, setCurrent] = React.useState(1);
+  const sharedProps: StepsProps = {
+    current,
+    onChange: setCurrent,
+    variant: 'filled',
+    items: [
+      { title: 'Start' },
+      { title: 'Review', icon: <ClockCircleOutlined /> },
+      { title: 'Done' },
+    ],
+    iconRender: (node) => <div>{node}</div>,
+  };
+  return (
+    <Flex vertical gap="medium">
+      <Steps {...sharedProps} type="dot" />
+      <Flex wrap gap="large">
+        <Steps {...sharedProps} type="inline" />
+        <Steps {...sharedProps} type="inline" variant="outlined" />
+      </Flex>
+    </Flex>
+  );
+};
+export default App;
+```
 ### 组件 Token
 Component Token Debug.
 

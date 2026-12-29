@@ -87,10 +87,12 @@
 | treeNodeFilterProp | 输入项过滤对应的 treeNode 属性 | string | `value` |  |
 | onSearch | 文本框值变化时的回调 | function(value: string) | - |  |
 ### Tree 方法 {#tree-methods}
-| 名称    | 描述     | 版本 |
-| ------- | -------- | ---- |
-| blur()  | 移除焦点 |      |
-| focus() | 获取焦点 |      |
+| 名称 | 描述 | 版本 |
+| --- | --- | --- |
+| blur() | 移除焦点 |  |
+| focus() | 获取焦点 |  |
+| scrollTo() | 滚动到指定像素位置（`scrollTo(120)`）或指定 key 的树节点（`scrollTo({ key: 'xxx', align: 'top' })`）；不传参数时仅展示滚动条 |  |
+| nativeElement | 返回 TreeSelect 的 DOM 节点 | 5.17.3 |
 ### TreeNode props
 > 建议使用 treeData 来代替 TreeNode，免去手动构造的麻烦
 | 参数            | 说明                                               | 类型      | 默认值 | 版本 |
